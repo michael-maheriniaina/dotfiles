@@ -1,0 +1,16 @@
+# Minimal dark setup
+prompt = Search...
+show = drun
+term = foot
+hide_on_key_release = true
+insensitive = true
+matching = fuzzy
+width = 35%
+lines = 10
+allow_markup = true
+image_size = 24
+location = center
+layer = overlay
+dynamic_lines = true
+no_actions = true
+

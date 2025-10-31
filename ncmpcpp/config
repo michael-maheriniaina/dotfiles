@@ -1,0 +1,7 @@
+# ~/.config/ncmpcpp/config
+visualizer_in_stereo = yes
+visualizer_type = spectrum
+progressbar_look = "─╼ "
+main_window_color = cyan
+header_visibility = no
+
